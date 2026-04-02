@@ -1,0 +1,130 @@
+/* src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Palet Warna Pastel Lembut */
+  --light-pastel: #FDFBFF;
+  --soft-pink: #FFD8E2;
+  --main-pastel-teal: #8FD9D2;
+  --accent-blue-pastel: #A2C4DD;
+  --accent-purple-pastel: #D8D2FA;
+  --accent-yellow-pastel: #FFE89C;
+  --text-dark: #1D3557;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--secondary-pastel);
+  color: var(--text-dark);
+}
+
+/* Auth Container */
+.auth-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-split-card {
+  display: flex;
+  background: white;
+  width: 900px;
+  height: 600px;
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+/* Kolom Kiri - Welcome Panel */
+.left-welcome-panel {
+  flex: 1;
+  background-color: var(--accent-purple-pastel);
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--text-dark);
+}
+
+.left-welcome-panel h1 { font-weight: 700; font-size: 2.8rem; margin: 0; }
+.left-welcome-panel p { font-size: 1rem; margin-top: 20px; color: #444; }
+
+.logo-container { position: absolute; top: 40px; left: 40px; font-weight: 700; font-size: 1.3rem; }
+.logo-icon { width: 30px; height: 30px; } /* Placeholder */
+
+/* Kolom Kanan - Form Panel */
+.right-form-panel {
+  flex: 1.5;
+  background-color: var(--light-pastel);
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-form-panel h2 { font-weight: 600; font-size: 2rem; color: var(--accent-pastel); margin: 0; }
+
+/* Input Fields */
+.input-field-group { width: 100%; margin-top: 40px; }
+
+.input-with-icon {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 15px 15px 15px 50px;
+  border: none;
+  border-radius: 12px;
+  background-color: #F6F8FD;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: #AAA;
+}
+
+/* Buttons */
+.btn-auth-full {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s;
+  color: white;
+}
+
+.btn-sign-up { background-color: var(--main-pastel-teal); margin-top: 30px; }
+.btn-sign-up:hover { background-color: #79BFB9; transform: translateY(-2px); }
+
+.btn-ghost-pastel {
+  background: none;
+  border: 2px solid white;
+  color: white;
+  border-radius: 12px;
+  padding: 10px 25px;
+  margin-top: 30px;
+}
+.btn-ghost-pastel:hover { background-color: white; color: var(--accent-purple-pastel); }
+
+/* Footer Link */
+.footer-switch-link { margin-top: 30px; font-size: 0.9rem; color: #666; }
+.switch-action { color: var(--accent-pastel); cursor: pointer; text-decoration: underline; font-weight: 600; }
